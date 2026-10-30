@@ -131,7 +131,7 @@ export const todosProjetos = [
             tecnologias: ["HTML5", "CSS3", "JavaScript"],
             site: "https://clone-amazon-projeto.vercel.app/",
             github: "https://github.com/kayquemab/Projeto_CloneAmazon",
-            video: "",
+            video: "/VideosProjetos/video_amazon.mp4",
         },
         {
             name: "Projeto: Vizinho Indica",
