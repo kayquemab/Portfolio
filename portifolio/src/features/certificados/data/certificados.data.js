@@ -23,6 +23,11 @@ export const certificados = [
         data: "Emitido: Set 2025",
         imagem: "",
       },
+      {
+        titulo: "MySQL [40 Horas]",
+        data: "Emitido: Set 2025",
+        imagem: "",
+      },
     ],
   },
 
