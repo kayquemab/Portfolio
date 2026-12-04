@@ -27,12 +27,6 @@ export const certificados = [
   },
 
   {
-    instituicao: "Hora de Codar",
-    icone: "/certificados/instituicoes/hora-de-codar.png",
-    certificados: [],
-  },
-
-  {
     instituicao: "Trybe",
     icone: "/certificados/instituicoes/trybe.png",
     certificados: [
@@ -74,6 +68,11 @@ export const certificados = [
         titulo: "Curso Intensivo de React Hooks",
         data: "Emitido: Fev 2026",
         imagem: "/certificados/GreatStack/ReactHooks.png",
+      },
+      {
+        titulo: "Projeto Full Stack de E-commerce",
+        data: "Emitido: Dez 2026",
+        imagem: "/certificados/GreatStack/E-Commerce.png",
       },
     ],
   },
