@@ -161,4 +161,13 @@ export const todosProjetos = [
         github: "https://github.com/kayquemab/Projeto_ExerciciosSQL",
         video: "/VideosProjetos/video_sql.mp4",
     },
+    {
+        name: "Calculadora Web",
+        descricao: "Calculadora web desenvolvida com HTML, CSS e JavaScript.",
+        descricaoDetalhada: "Calculadora web simples desenvolvida para realizar operações matemáticas básicas, com interface intuitiva e responsiva.",
+        tecnologias: ["HTML5", "CSS3", "JavaScript"],
+        site: "https://calculadora-web-projeto.vercel.app/",
+        github: "https://github.com/kayquemab/Projeto_CalculadoraWeb",
+        video: "/VideosProjetos/video_calculadora.mp4",
+    },
 ];
